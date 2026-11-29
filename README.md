@@ -11,7 +11,7 @@
 ## 3. Kurulum ve Çalıştırma Adımları
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adiniz>/YMH219-SpeechApp.git
+   git clone https://github.com/Shuja-2406/YMH219-SpeechApp.git
    ```
 2. `YMH219-SpeechApp.sln` dosyasını **Visual Studio 2022** ile açın. Visual Studio NuGet paketlerini (`System.Speech`) otomatik olarak geri yükleyecektir.
 3. **F5** ile uygulamayı başlatın.
