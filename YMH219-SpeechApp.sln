@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YMH219-SpeechApp", "YMH219-SpeechApp.csproj", "{247ED8E1-0D46-5650-9B07-A69D2534A52E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{247ED8E1-0D46-5650-9B07-A69D2534A52E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{247ED8E1-0D46-5650-9B07-A69D2534A52E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{247ED8E1-0D46-5650-9B07-A69D2534A52E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{247ED8E1-0D46-5650-9B07-A69D2534A52E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C716F049-94DD-5DF4-8D60-918120828D70}
+	EndGlobalSection
+EndGlobal
